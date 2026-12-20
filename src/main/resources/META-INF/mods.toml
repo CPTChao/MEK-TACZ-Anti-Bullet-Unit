@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="MEK:TACZ防弹单元"
+authors="${mod_authors}"
+description='''MEK:TACZ Anti-Bullet Unit - adds a MekaSuit unit for Mekanism that consumes suit energy to absorb TACZ bullet damage, including armor-piercing rounds.
+为 Mekanism 的 MekaSuit 添加「防弹单元」，消耗套装电量完全吸收 TACZ 子弹伤害（含穿甲弹）。'''
+
+[[dependencies.splqmod]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.splqmod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.splqmod]]
+    modId="mekanism"
+    mandatory=true
+    versionRange="[10.4,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.splqmod]]
+    modId="tacz"
+    mandatory=false
+    versionRange="[1.1.8,)"
+    ordering="NONE"
+    side="BOTH"

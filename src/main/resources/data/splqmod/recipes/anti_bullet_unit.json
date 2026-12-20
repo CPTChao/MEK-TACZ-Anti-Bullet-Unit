@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABC",
+    "DED",
+    "FFF"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:partial_nbt",
+      "item": "tacz:ammo",
+      "nbt": "{AmmoId:\"tacz:50bmg\"}"
+    },
+    "B": {
+      "type": "forge:partial_nbt",
+      "item": "tacz:ammo",
+      "nbt": "{AmmoId:\"tacz:556x45\"}"
+    },
+    "C": {
+      "type": "forge:partial_nbt",
+      "item": "tacz:ammo",
+      "nbt": "{AmmoId:\"tacz:45acp\"}"
+    },
+    "D": {
+      "item": "mekanism:ultimate_induction_provider"
+    },
+    "E": {
+      "item": "mekanism:module_energy_unit"
+    },
+    "F": {
+      "item": "mekanism:pellet_antimatter"
+    }
+  },
+  "result": {
+    "item": "splqmod:anti_bullet_unit",
+    "count": 1
+  }
+}
